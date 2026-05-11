@@ -1,7 +1,7 @@
 from gensim.models import Word2Vec
 import pandas as pd
 
-from src.utils.paths import PROCESSED_DATA_DIR 
+from src.utils.paths import PROCESSED_DATA_DIR
 
 df = pd.read_csv(PROCESSED_DATA_DIR / "processed.csv")
 
